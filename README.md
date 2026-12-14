@@ -75,6 +75,7 @@ Real-time explorer for the Brazilian stock market (B3): quotes, history and on-d
 | Area | What I'm doing |
 |---|---|
 | 🔌 **MCP servers** | Exposing real product data to agents safely ([SmarterCash](https://smartercash.app)) |
+| 🔐 **Security & cryptography** | Per-user, revocable agent tokens, AWS KMS envelope encryption, Argon2 password hashing, JWT auth with rotating refresh tokens, rate limiting and breached-password checks |
 | 🧩 **[Agent skills](https://github.com/HeenriqueCDS/skills)** | Skills I use daily in Claude Code, Cursor and Codex, like a "shape chain" for designing backends before building them |
 | 🧠 **[Multi-agent systems](https://github.com/HeenriqueCDS/datareport-ai)** | Agents that clean a dataset, find insights, chart them and write a PDF report (Google ADK) |
 | 💬 **[LLM apps](https://github.com/HeenriqueCDS/CoinGPT)** | Tool-calling agents with real-time data, built on the Vercel AI SDK |
